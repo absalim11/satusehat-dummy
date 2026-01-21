@@ -1,0 +1,72 @@
+{
+    "resourceType": "ServiceRequest",
+    "identifier": [
+        {
+            "system": "http://sys-ids.kemkes.go.id/servicerequest/{organizationID}",
+            "value": "00001"
+        }
+    ],
+    "status": "active",
+    "intent": "original-order",
+    "priority": "routine",
+    "code": {
+        "coding": [
+            {
+                "system": "http://snomed.info/sct",
+                "code": "3457005",
+                "display": "Patient referral"
+            }
+        ],
+        "text": "Kontrol rutin regimen TB bulan ke-2"
+    },
+    "subject": {
+        "reference": "Patient/{patientID}",
+        "display": "{patientName}"
+    },
+    "encounter": {
+        "reference": "Encounter/{encounterID}",
+        "display": "{dateCreateText}"
+    },
+    "occurrenceDateTime": "{dateCreated}",
+    "authoredOn": "{dateCreated}",
+    "requester": {
+        "reference": "Practitioner/{practitionerID}",
+        "display": "{practitionerName}"
+    },
+    "performer": [
+        {
+            "reference": "Practitioner/{practitionerID}",
+            "display": "{practitionerName}"
+        }
+    ],
+    "reasonCode": [
+        {
+            "coding": [
+                {
+                    "system": "http://hl7.org/fhir/sid/icd-10",
+                    "code": "A15.0",
+                    "display": "Tuberculosis of lung, confirmed by sputum microscopy with or without culture"
+                }
+            ],
+            "text": "Kontrol rutin bulanan"
+        }
+    ],
+    "locationCode": [
+        {
+            "coding": [
+                {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+                    "code": "OF",
+                    "display": "Outpatient Facility"
+                }
+            ]
+        }
+    ],
+    "locationReference": [
+        {
+            "reference": "Location/{locationID}",
+            "display": "Ruang 1A, Poliklinik Rawat Jalan"
+        }
+    ],
+    "patientInstruction": "Kontrol setelah 1 bulan minum obat anti tuberkulosis. Dalam keadaan darurat dapat menghubungi hotline RS di nomor 14045"
+}

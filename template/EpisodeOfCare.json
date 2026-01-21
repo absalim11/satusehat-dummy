@@ -1,0 +1,61 @@
+{
+    "resourceType": "EpisodeOfCare",
+    "identifier": [
+        {
+            "system": "http://sys-ids.kemkes.go.id/episode-of-care/{organizationID}",
+            "value": "EOC12345"
+        }
+    ],
+    "status": "active",
+    "statusHistory": [
+        {
+            "status": "active",
+            "period": {
+                "start": "{dateCreated}"
+            }
+        }
+    ],
+    "type": [
+        {
+            "coding": [
+                {
+                    "system": "http://terminology.kemkes.go.id/CodeSystem/episodeofcare-type",
+                    "code": "TB-SO",
+                    "display": "Tuberkulosis Sensitif Obat"
+                }
+            ]
+        }
+    ],
+    "diagnosis": [
+        {
+            "condition": {
+                "reference": "Condition/{conditionID}",
+                "display": "Tuberculosis of lung"
+            },
+            "role": {
+                "coding": [
+                    {
+                        "system": "http://terminology.hl7.org/CodeSystem/diagnosis-role",
+                        "code": "DD",
+                        "display": "Discharged Diagnosis"
+                    }
+                ]
+            },
+            "rank": 1
+        }
+    ],
+    "patient": {
+        "reference": "Patient/{patientID}",
+        "display": "{patientName}"
+    },
+    "managingOrganization": {
+        "reference": "Organization/{organizationID}"
+    },
+    "period": {
+        "start": "{dateCreated}"
+    },
+    "careManager": {
+        "reference": "Practitioner/{practitionerID}",
+        "display": "{practitionerName}"
+    }
+}

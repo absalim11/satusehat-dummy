@@ -1,0 +1,114 @@
+{
+  "resourceType": "Patient",
+  "id": "{patientID}",
+  "identifier": [
+    {
+      "system": "http://sys-ids.kemkes.go.id/patient",
+      "use": "usual",
+      "value": "{patientID}"
+    },
+    {
+      "system": "https://fhir.kemkes.go.id/id/nik",
+      "use": "official",
+      "value": "3211234567890123"
+    }
+  ],
+  "active": true,
+  "name": [
+    {
+      "use": "official",
+      "text": "{patientName}",
+      "family": "{facilityName}",
+      "given": [
+        "Test"
+      ]
+    }
+  ],
+  "telecom": [
+    {
+      "system": "phone",
+      "value": "081234567890",
+      "use": "mobile"
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1980-05-15",
+  "address": [
+    {
+      "use": "home",
+      "type": "physical",
+      "text": "Test address for {facilityName}",
+      "line": [
+        "Test Street"
+      ],
+      "city": "Test City",
+      "district": "Test District",
+      "state": "Test State",
+      "postalCode": "40000",
+      "country": "ID"
+    }
+  ],
+  "maritalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+        "code": "M",
+        "display": "Married"
+      }
+    ],
+    "text": "Menikah"
+  },
+  "contact": [
+    {
+      "relationship": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+              "code": "C",
+              "display": "Emergency Contact"
+            }
+          ]
+        }
+      ],
+      "name": {
+        "use": "usual",
+        "text": "Test Contact",
+        "family": "Contact",
+        "given": [
+          "Test"
+        ]
+      },
+      "telecom": [
+        {
+          "system": "phone",
+          "value": "081345678901"
+        }
+      ],
+      "address": {
+        "use": "home",
+        "type": "physical",
+        "text": "Test Contact Address"
+      },
+      "gender": "female",
+      "period": {
+        "start": "{dateCreated}"
+      }
+    }
+  ],
+  "communication": [
+    {
+      "language": {
+        "coding": [
+          {
+            "system": "urn:ietf:bcp:47",
+            "code": "id",
+            "display": "Indonesia"
+          }
+        ],
+        "text": "Indonesia"
+      },
+      "preferred": true
+    }
+  ]
+}

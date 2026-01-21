@@ -1,0 +1,61 @@
+{
+  "resourceType": "Observation",
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "625-4",
+        "display": "Bacillus tuberculosis Ag [Presence] in Sputum by Immunofluorescence"
+      }
+    ],
+    "text": "BTA Sputum"
+  },
+  "subject": {
+    "reference": "Patient/{patientID}",
+    "display": "{patientName}"
+  },
+  "encounter": {
+    "reference": "Encounter/{encounterID}",
+    "display": "{dateCreateText}"
+  },
+  "effectiveDateTime": "{dateCreated}",
+  "issued": "{dateCreated}",
+  "performer": [
+    {
+      "reference": "Practitioner/{practitionerID}",
+      "display": "{practitionerName}"
+    }
+  ],
+  "valueString": "Reaktif (+)",
+  "interpretation": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "POS",
+          "display": "Positive"
+        }
+      ]
+    }
+  ],
+  "specimen": {
+    "reference": "Specimen/{specimenID}"
+  },
+  "referenceRange": [
+    {
+      "text": "Negatif (-) = Tidak ditemukan BTA, Positif (+) = Ditemukan BTA"
+    }
+  ]
+}

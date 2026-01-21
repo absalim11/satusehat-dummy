@@ -1,0 +1,71 @@
+{
+    "resourceType": "ClinicalImpression",
+    "identifier": [
+        {
+            "system": "http://sys-ids.kemkes.go.id/clinicalimpression/{organizationID}",
+            "use": "official",
+            "value": "Prognosis_000123"
+        }
+    ],
+    "status": "completed",
+    "description": "Pasien terdiagnosa TB, dan tidak menunjukkan adanya resistensi obat",
+    "subject": {
+        "reference": "Patient/{patientID}",
+        "display": "{patientName}"
+    },
+    "encounter": {
+        "reference": "Encounter/{encounterID}",
+        "display": "{dateCreateText}"
+    },
+    "effectiveDateTime": "{dateCreated}",
+    "date": "{dateCreated}",
+    "assessor": {
+        "reference": "Practitioner/{practitionerID}",
+        "display": "{practitionerName}"
+    },
+    "problem": [
+        {
+            "reference": "Condition/{conditionID}"
+        }
+    ],
+    "investigation": [
+        {
+            "code": {
+                "text" : "Pemeriksaan Sputum BTA"
+            },
+            "item": [
+                {
+                    "reference": "Observation/{observationID}"
+                }
+            ]
+        }
+    ],
+    "summary": "Prognosis terhadap gejala klinis dan terkonfirmasi Tuberculosis",
+    "finding": [
+        {
+            "itemCodeableConcept": {
+                "coding": [
+                    {
+                        "system": "http://hl7.org/fhir/sid/icd-10",
+                        "code": "A15.0",
+                        "display": "Tuberculosis of lung, confirmed by sputum microscopy with or without culture"
+                    }
+                ]
+            },
+            "itemReference": {
+                "reference": "Condition/{conditionID}"
+            }
+        }
+    ],
+    "prognosisCodeableConcept": [
+        {
+            "coding": [
+                {
+                    "system": "http://snomed.info/sct",
+                    "code": "170968001",
+                    "display": "Prognosis good"
+                }
+            ]
+        }
+    ]
+}

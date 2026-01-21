@@ -1,0 +1,19 @@
+{
+	"RAM" : {
+		"ClientId" : "",
+		"ClientSecreet" : "",
+		"OrganizationId" : "",
+		"PatientId" : "",
+		"PatientName" : "",
+		"EncounterId" : "",
+		"PractitionerId" : "",
+		"PractitionerName" : "",
+		"LocationId" : "",
+		"ObservationId" : "",
+		"ConditionId" : "",
+		"SpecimenId" : "",
+		"ServiceRequestId" : "",
+		"DateCreated" : "",
+		"DateCreateText" : "Kunjungan {patientName} pada {dateCreatedIndo}"
+	}
+}

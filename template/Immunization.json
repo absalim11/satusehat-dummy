@@ -1,0 +1,90 @@
+{
+    "resourceType": "Immunization",
+    "status": "completed",
+    "vaccineCode": {
+        "coding": [
+            {
+                "system": "http://sys-ids.kemkes.go.id/kfa",
+                "code": "93000005",
+                "display": "Vaksin DTP-HB-Hib (Pentabio)"
+            }
+        ]
+    },
+    "patient": {
+        "reference": "Patient/{patientID}",
+        "display": "{patientName}"
+    },
+    "encounter": {
+       "reference": "Encounter/{encounterID}",
+       "display": "{dateCreateText}"
+    },
+    "occurrenceDateTime": "{dateCreated}",
+    "recorded": "{dateCreated}",
+    "primarySource": true,
+    "location": {
+        "reference": "Location/{locationID}",
+        "display": "Ruang 1A, Poliklinik Rawat Jalan"
+    },
+    "lotNumber": "202009007",
+    "expirationDate": "2025-12-31",
+    "route": {
+        "coding": [
+            {
+                "system": "http://www.whocc.no/atc",
+                "code": "inj.intramuscular",
+                "display": "Injection Intramuscular"
+            }
+        ]
+    },
+    "doseQuantity": {
+        "value": 1,
+        "unit": "mL",
+        "system": "http://unitsofmeasure.org",
+        "code": "mL"
+    },
+    "performer": [
+        {
+            "function": {
+                "coding": [
+                    {
+                        "system": "http://terminology.hl7.org/CodeSystem/v2-0443",
+                        "code": "AP",
+                        "display": "Administering Provider"
+                    }
+                ]
+            },
+            "actor": {
+                "reference": "Practitioner/{practitionerID}",
+                "display": "{practitionerName}"
+            }
+        }
+    ],
+    "reasonCode": [
+        {
+            "coding": [
+                {
+                    "system": "http://snomed.info/sct",
+                    "code": "429060002",
+                    "display": "Procedure to meet occupational requirement"
+                }
+            ]
+        }
+    ],
+    "protocolApplied": [
+        {
+            "doseNumberPositiveInt": 1,
+            "seriesDosesPositiveInt": 3
+        }
+    ],
+    "programEligibility": [
+        {
+            "coding": [
+                {
+                    "system": "http://terminology.kemkes.go.id/CodeSystem/immunization-program-eligibility",
+                    "code": "1",
+                    "display": "Diverifikasi"
+                }
+            ]
+        }
+    ]
+}

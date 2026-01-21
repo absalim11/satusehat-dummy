@@ -1,0 +1,46 @@
+{
+  "resourceType": "QuestionnaireResponse",
+  "questionnaire": "https://fhir.kemkes.go.id/Questionnaire/Q0001",
+  "status": "completed",
+  "subject": {
+    "reference": "Patient/{patientID}",
+    "display": "{patientName}"
+  },
+  "encounter": {
+    "reference": "Encounter/{encounterID}",
+    "display": "{dateCreateText}"
+  },
+  "authored": "{dateCreated}",
+  "author": {
+    "reference": "Practitioner/{practitionerID}",
+    "display": "{practitionerName}"
+  },
+  "source": {
+    "reference": "Patient/{patientID}",
+    "display": "{patientName}"
+  },
+  "item": [
+    {
+      "linkId": "1",
+      "text": "Apakah Anda merokok?",
+      "answer": [
+        {
+          "valueCoding": {
+            "system": "http://terminology.kemkes.go.id/CodeSystem/clinical-term",
+            "code": "QN0001",
+            "display": "Tidak"
+          }
+        }
+      ]
+    },
+    {
+      "linkId": "2",
+      "text": "Berat Badan",
+      "answer": [
+        {
+          "valueDecimal": 65.5
+        }
+      ]
+    }
+  ]
+}

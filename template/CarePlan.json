@@ -1,0 +1,31 @@
+{
+  "resourceType": "CarePlan",
+  "status": "active",
+  "intent": "plan",
+  "title": "Rencana Tindak Lanjut Pengobatan TB",
+  "description": "Rencana pengobatan rutin fase intensif dan pemantauan kepatuhan minum obat pasien selama 1 bulan.",
+  "subject": {
+    "reference": "Patient/{patientID}",
+    "display": "{patientName}"
+  },
+  "encounter": {
+    "reference": "Encounter/{encounterID}",
+    "display": "{dateCreateText}"
+  },
+  "created": "{dateCreated}",
+  "author": {
+    "reference": "Practitioner/{practitionerID}",
+    "display": "{practitionerName}"
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.kemkes.go.id/CodeSystem/care-plan-category",
+          "code": "CPC001",
+          "display": "Rencana Pengobatan"
+        }
+      ]
+    }
+  ]
+}
